@@ -1,0 +1,11 @@
+name = "edge-weight"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# KV for weight profiles (adapted per-region)
+[[kv_namespaces]]
+binding = "WEIGHTS"
+id = "aebe04bccd054064bbfbdcec3640b94f"
+
+[observability]
+enabled = true
